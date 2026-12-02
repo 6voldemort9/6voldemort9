@@ -32,6 +32,7 @@ jobs:
       - name: Generate statistics, trophies and contributions locally
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
         run: python3 .github/scripts/generate_profile_assets.py
 
       - name: Copy snake into the repository assets
