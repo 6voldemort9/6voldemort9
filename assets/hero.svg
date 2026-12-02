@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-labelledby="t d">
+  <title id="t">Voldemort</title>
+  <desc id="d">Developer building game systems and developer tools.</desc>
+  <style>
+    :root {
+      --bg: #f5f5f7; --fg: #1d1d1f; --fg2: #6e6e73; --accent: #0071e3;
+      --glass: rgba(255,255,255,.62); --stroke: rgba(0,0,0,.08);
+      --orb1: #7fb6ff; --orb2: #c9b6ff; --orb-op: .55;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b0b0d; --fg: #f5f5f7; --fg2: #a1a1a6; --accent: #2997ff;
+        --glass: rgba(44,44,48,.55); --stroke: rgba(255,255,255,.12);
+        --orb1: #0a64d6; --orb2: #6d3fd1; --orb-op: .5;
+      }
+    }
+    @media (prefers-contrast: more) {
+      :root { --glass: var(--bg); --stroke: var(--fg2); --orb-op: 0; }
+    }
+    text { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Helvetica, Arial, sans-serif; }
+    .bg   { fill: var(--bg); }
+    .card { fill: var(--glass); stroke: var(--stroke); stroke-width: 1; }
+    .eyebrow { fill: var(--accent); font-size: 15px; font-weight: 600; letter-spacing: .08em; }
+    .name { fill: var(--fg); font-size: 76px; font-weight: 700; letter-spacing: -0.03em; }
+    .sub  { fill: var(--fg2); font-size: 22px; font-weight: 400; letter-spacing: -0.01em; }
+    .chip { fill: none; stroke: var(--stroke); stroke-width: 1; }
+    .chipt{ fill: var(--fg2); font-size: 14px; font-weight: 500; letter-spacing: .01em; }
+    .in { opacity: 0; animation: rise .9s cubic-bezier(.2,.8,.2,1) forwards; }
+    .d1 { animation-delay: .05s } .d2 { animation-delay: .15s } .d3 { animation-delay: .25s } .d4 { animation-delay: .35s }
+    @keyframes rise { from { opacity: 0; transform: translateY(10px) } to { opacity: 1; transform: none } }
+    @media (prefers-reduced-motion: reduce) { .in { animation: none; opacity: 1 } }
+  </style>
+  <defs>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="55"/></filter>
+    <clipPath id="clip"><rect width="900" height="300" rx="28"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect class="bg" width="900" height="300"/>
+    <g filter="url(#blur)" style="opacity:var(--orb-op)">
+      <circle cx="760" cy="40" r="120" style="fill:var(--orb1)"/>
+      <circle cx="640" cy="260" r="100" style="fill:var(--orb2)"/>
+    </g>
+    <rect class="card" x="24" y="24" width="852" height="252" rx="22"/>
+  </g>
+  <g transform="translate(64 0)">
+    <text class="eyebrow in d1" x="0" y="82">DEVELOPER</text>
+    <text class="name in d2" x="-3" y="162">Voldemort</text>
+    <text class="sub in d3" x="0" y="204">I build game systems and developer tools.</text>
+    <g class="in d4">
+      <rect class="chip" x="0"   y="226" width="62"  height="30" rx="15"/><text class="chipt" x="31"  y="246" text-anchor="middle">Lua</text>
+      <rect class="chip" x="72"  y="226" width="108" height="30" rx="15"/><text class="chipt" x="126" y="246" text-anchor="middle">TypeScript</text>
+      <rect class="chip" x="190" y="226" width="78"  height="30" rx="15"/><text class="chipt" x="229" y="246" text-anchor="middle">Python</text>
+      <rect class="chip" x="278" y="226" width="78"  height="30" rx="15"/><text class="chipt" x="317" y="246" text-anchor="middle">FiveM</text>
+      <rect class="chip" x="366" y="226" width="78"  height="30" rx="15"/><text class="chipt" x="405" y="246" text-anchor="middle">Roblox</text>
+    </g>
+  </g>
+</svg>

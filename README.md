@@ -1,79 +1,55 @@
 <div align="center">
 
-# Voldemort
-
-**Developer · Builder · Creator**
-
-*Building things. Breaking things. Learning everything.*
+<img src="./assets/hero.svg" alt="Voldemort — Developer building game systems and developer tools" width="100%">
 
 <br>
 
-[GitHub](https://github.com/robalex01) · Discord `6voldemort` · [Contact](mailto:6voldemort69@gmail.com)
+[GitHub](https://github.com/robalex01) &nbsp;·&nbsp; [Email](mailto:6voldemort69@gmail.com) &nbsp;·&nbsp; Discord `6voldemort`
 
 </div>
 
----
+<br>
 
-## 👋 About me
+## About
 
-I build game servers, game systems and developer tools. Most of my time goes into **Lua** (FiveM and Roblox), with **TypeScript / Electron** for desktop tooling and **Python** for automation.
+I'm a developer focused on game server systems and developer tooling. My day-to-day work is **Lua** on FiveM and Roblox, **TypeScript** and **Electron** for desktop tools, and **Python** for automation.
 
-- 🔭 **Now:** shipping Factory Empire, growing Alkia RP, polishing Git Architect
-- 🌱 **Learning:** new technologies, better architecture, cleaner tooling
-- 💬 **Ask me about:** FiveM (ESX, ox_lib, oxmysql), Roblox/Lua, Electron + Vite, automation
+I care about clear architecture, small and readable code, and tools that remove friction.
 
----
+<br>
 
-## 🚀 Projects
-
-| Project | What it is | Stack |
-|---|---|---|
-| 🏭 [**Factory Empire**](https://github.com/robalex01/Factory-Empire) | Roblox factory / tycoon game about automation and production: *mine → transform → assemble → ship* | `Roblox` `Lua` |
-| 🎮 **Alkia RP** | FiveM roleplay server with custom resources: jobs, administration, Discord integration | `FiveM` `Lua` `ESX` `ox_lib` `oxmysql` |
-| 🧩 [**Git Architect**](https://github.com/robalex01/Git-Architect) | Visual Git project manager that makes Git workflows easier to understand | `Electron` `Vite` `TypeScript` `Git` |
-
----
-
-## 🛠️ Tech stack
+## Expertise
 
 | | |
 |---|---|
-| **Languages** | `Lua` · `JavaScript` · `TypeScript` · `Python` |
-| **Frameworks & tools** | `React` · `Node.js` · `Vite` · `Electron` · `Git` |
-| **Platforms** | `FiveM` · `Roblox` · `Windows` |
+| **Game platforms** | FiveM (ESX, ox_lib, oxmysql) · Roblox |
+| **Languages** | Lua · TypeScript · JavaScript · Python |
+| **Tooling** | Node.js · React · Vite · Electron · Git |
+| **Environment** | Windows |
 
----
+<br>
 
-## 📊 GitHub activity
+## Activity
 
 <div align="center">
 
-<img src="./assets/github-stats.svg" alt="Voldemort GitHub statistics" width="100%">
+<img src="./assets/github-stats.svg" alt="GitHub statistics" width="100%">
 
-<img src="./assets/github-languages.svg" alt="Voldemort top languages" width="100%">
+<img src="./assets/github-languages.svg" alt="Most used languages" width="100%">
 
-<img src="./assets/github-contributions.svg" alt="Voldemort GitHub contributions" width="100%">
-
-<img src="./assets/github-trophies.svg" alt="Voldemort GitHub trophies" width="100%">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/github-snake.svg">
-  <img src="./assets/github-snake.svg" alt="GitHub contribution snake" width="100%">
-</picture>
+<img src="./assets/github-contributions.svg" alt="Contributions over the last year" width="100%">
 
 </div>
 
----
+<br>
 
-## 🌐 Connect
+## Contact
 
-- **GitHub:** [@robalex01](https://github.com/robalex01)
-- **Discord:** `6voldemort`
-- **Business / pro:** [6voldemort69@gmail.com](mailto:6voldemort69@gmail.com)
+For professional inquiries: [6voldemort69@gmail.com](mailto:6voldemort69@gmail.com)  
+Discord: `6voldemort`
 
 <div align="center">
 
-<sub>Stats and snake are generated daily by GitHub Actions, with no external image service.</sub>
+<sub>Statistics are generated daily by GitHub Actions.</sub>
 
 </div>
