@@ -4,7 +4,7 @@
 
 <br>
 
-[GitHub](https://github.com/robalex01) &nbsp;·&nbsp; [Email](mailto:6voldemort69@gmail.com) &nbsp;·&nbsp; Discord `6voldemort`
+[GitHub](https://github.com/6voldemort9) &nbsp;·&nbsp; [Email](mailto:6voldemort69@gmail.com) &nbsp;·&nbsp; Discord `6voldemort`
 
 </div>
 

@@ -9,7 +9,7 @@ back to the default GITHUB_TOKEN, which only sees public data.
 import json, os, sys, urllib.request, html
 from pathlib import Path
 
-USER = "robalex01"
+USER = "6voldemort9"
 TOKEN = os.environ.get("PROFILE_TOKEN") or os.environ["GITHUB_TOKEN"]
 HAS_PAT = bool(os.environ.get("PROFILE_TOKEN"))
 ROOT = Path("assets")
@@ -28,7 +28,7 @@ def graphql(query, variables=None):
         headers={
             "Authorization": f"Bearer {TOKEN}",
             "Content-Type": "application/json",
-            "User-Agent": "robalex01-profile-assets",
+            "User-Agent": "6voldemort9-profile-assets",
         },
     )
     with urllib.request.urlopen(req, timeout=30) as r:

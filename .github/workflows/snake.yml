@@ -24,7 +24,7 @@ jobs:
       - name: Generate contribution snake locally
         uses: Platane/snk/svg-only@v3
         with:
-          github_user_name: robalex01
+          github_user_name: 6voldemort9
           outputs: |
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
